@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+dist/
+build/
+*.spec
+*.egg-info/
+
+# Local/private config
+.env
+appsettings.json
+
+# Generated outputs
+outputs/*
+!outputs/.gitkeep
+data/market_cache/
+data/matplotlib_cache/
+
+# Local sample packages can be large or vendor-restricted.
+sample_outputs/*
+!sample_outputs/.gitkeep
